@@ -3,17 +3,17 @@
 <a href="https://github.com/0xTimQ/free-chatgpt">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img alt="free-chatgpt: a free, open-source voice and screen agent for your Mac, an alternative to OpenAI Skydive" src="assets/banner-light.png" width="100%">
+    <img alt="free-chatgpt: a free, open-source voice and screen agent for your Mac, an alternative to OpenAI Skydive" src="assets/banner-dark.png" width="100%">
   </picture>
 </a>
 
 <br/>
 
-[![Cost](https://img.shields.io/badge/the_app-$0-0e9e6a?style=flat-square)](#-what-is-this)
+[![Cost](https://img.shields.io/badge/the_app-$0-111111?style=flat-square)](#-what-is-this)
 [![Platform](https://img.shields.io/badge/macOS-14%2B-1F1E1D?style=flat-square&logo=apple&logoColor=white)](#-step-1-check-your-mac)
-[![License](https://img.shields.io/badge/app_license-MIT-1f7a5a?style=flat-square)](#-license--disclaimer)
-[![Stars](https://img.shields.io/github/stars/0xTimQ/free-chatgpt?style=flat-square&logo=github&color=0e9e6a)](https://github.com/0xTimQ/free-chatgpt/stargazers)
-[![Checked](https://img.shields.io/badge/checked-2026--12--15-1f7a5a?style=flat-square)](#-license--disclaimer)
+[![License](https://img.shields.io/badge/app_license-MIT-111111?style=flat-square)](#-license--disclaimer)
+[![Stars](https://img.shields.io/github/stars/0xTimQ/free-chatgpt?style=flat-square&logo=github&color=111111)](https://github.com/0xTimQ/free-chatgpt/stargazers)
+[![Checked](https://img.shields.io/badge/checked-2026--12--15-111111?style=flat-square)](#-license--disclaimer)
 
 [![Follow @0xTimQ](https://img.shields.io/badge/Follow-@0xTimQ-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=0xTimQ)
 
